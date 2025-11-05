@@ -1,0 +1,1 @@
+## Ho svolto l'esercizio assegnatomi, ma ho trovato un pò di difficoltà in alcuni esercizi e nn sono riuscito a completarli del tutto
